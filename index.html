@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hayamax Distribuidora de Produtos Eletrônicos | Ibiporã - PR</title>
+  <meta name="description" content="Hayamax Distribuidora de Produtos Eletrônicos LTDA. Comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico desde 1997, em Ibiporã - Paraná.">
+  <meta name="theme-color" content="#1d4ed8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__group">
+        <a href="tel:+554333776600" class="topbar__link"><i class="fa-solid fa-phone"></i> (43) 3377-6600</a>
+        <a href="mailto:auditoria@hayamax.com.br" class="topbar__link"><i class="fa-solid fa-envelope"></i> auditoria@hayamax.com.br</a>
+      </div>
+      <div class="topbar__group topbar__group--right">
+        <span class="topbar__link"><i class="fa-solid fa-location-dot"></i> Ibiporã - Paraná</span>
+        <span class="topbar__link"><i class="fa-solid fa-calendar-check"></i> Desde 1997</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Hayamax - página inicial">
+        <span class="logo__icon"><i class="fa-solid fa-bolt"></i></span>
+        <span class="logo__text">HAYA<strong>MAX</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link active">Início</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#produtos" class="nav__link">Produtos</a></li>
+          <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+          <li><a href="#atuacao" class="nav__link">Atuação</a></li>
+          <li><a href="#empresa" class="nav__link">Dados</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+          <li><a href="#privacidade" class="nav__link">Privacidade</a></li>
+        </ul>
+        <a href="#contato" class="btn btn--accent nav__cta"><i class="fa-solid fa-headset"></i> Fale conosco</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="progress" id="progress"></div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="shape shape--1"></span>
+        <span class="shape shape--2"></span>
+        <span class="shape shape--3"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge"><i class="fa-solid fa-certificate"></i> Distribuidora atacadista desde 1997</span>
+          <h1>Tecnologia que <span class="highlight">conecta</span> o seu negócio ao mercado</h1>
+          <p class="hero__text">A <strong>Hayamax Distribuidora de Produtos Eletrônicos</strong> atua no comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico, com sede em Ibiporã, no Paraná, e inscrições estaduais no PR, MG e RS.</p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--accent btn--lg"><i class="fa-solid fa-handshake"></i> Seja nosso parceiro</a>
+            <a href="#sobre" class="btn btn--ghost btn--lg"><i class="fa-solid fa-circle-play"></i> Conheça a empresa</a>
+          </div>
+          <ul class="hero__checks">
+            <li><i class="fa-solid fa-circle-check"></i> CNPJ ativo e regularizado</li>
+            <li><i class="fa-solid fa-circle-check"></i> Atendimento B2B</li>
+            <li><i class="fa-solid fa-circle-check"></i> Atuação em 3 estados</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="orbit">
+            <div class="orbit__center"><i class="fa-solid fa-bolt"></i></div>
+            <span class="orbit__item orbit__item--1"><i class="fa-solid fa-mobile-screen-button"></i></span>
+            <span class="orbit__item orbit__item--2"><i class="fa-solid fa-headphones"></i></span>
+            <span class="orbit__item orbit__item--3"><i class="fa-solid fa-tv"></i></span>
+            <span class="orbit__item orbit__item--4"><i class="fa-solid fa-laptop"></i></span>
+            <span class="orbit__item orbit__item--5"><i class="fa-solid fa-gamepad"></i></span>
+            <span class="orbit__item orbit__item--6"><i class="fa-solid fa-camera"></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTATÍSTICAS -->
+    <section class="stats" aria-label="Números da empresa">
+      <div class="container stats__grid">
+        <div class="stat">
+          <span class="stat__icon stat__icon--blue"><i class="fa-solid fa-hourglass-half"></i></span>
+          <strong class="stat__number" id="statYears" data-target="29">0</strong>
+          <span class="stat__label">Anos de história</span>
+        </div>
+        <div class="stat">
+          <span class="stat__icon stat__icon--orange"><i class="fa-solid fa-map-location-dot"></i></span>
+          <strong class="stat__number" data-target="3">0</strong>
+          <span class="stat__label">Estados com inscrição</span>
+        </div>
+        <div class="stat">
+          <span class="stat__icon stat__icon--green"><i class="fa-solid fa-file-invoice"></i></span>
+          <strong class="stat__number" data-target="5">0</strong>
+          <span class="stat__label">Inscrições estaduais</span>
+        </div>
+        <div class="stat">
+          <span class="stat__icon stat__icon--pink"><i class="fa-solid fa-shield-halved"></i></span>
+          <strong class="stat__number" data-target="100" data-suffix="%">0</strong>
+          <span class="stat__label">Compromisso com a conformidade</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__tag"><i class="fa-solid fa-building"></i> Quem somos</span>
+          <h2>Sobre a Hayamax</h2>
+          <p>Uma empresa com quase três décadas de atuação no atacado de eletrônicos.</p>
+        </header>
+
+        <div class="about">
+          <div class="about__text">
+            <p>A <strong>Hayamax Distribuidora de Produtos Eletrônicos LTDA</strong> foi fundada em <strong>28 de fevereiro de 1997</strong> e está sediada em Ibiporã, no norte do Paraná. Constituída como Sociedade Empresária Limitada, atua no <strong>comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico</strong>.</p>
+            <p>Ao longo de sua trajetória, a empresa estruturou sua operação para atender o varejo e o comércio em geral, com presença fiscal em <strong>Paraná, Minas Gerais e Rio Grande do Sul</strong>, o que amplia o alcance logístico e comercial junto a lojistas e revendedores.</p>
+            <ul class="about__list">
+              <li><i class="fa-solid fa-circle-check"></i> Atuação 100% voltada ao canal atacadista</li>
+              <li><i class="fa-solid fa-circle-check"></i> Estrutura fiscal em três estados</li>
+              <li><i class="fa-solid fa-circle-check"></i> Transparência nos dados cadastrais</li>
+              <li><i class="fa-solid fa-circle-check"></i> Atendimento direto e personalizado</li>
+            </ul>
+            <a href="#empresa" class="btn btn--primary"><i class="fa-solid fa-id-card"></i> Ver dados cadastrais</a>
+          </div>
+
+          <div class="about__cards">
+            <article class="mvv mvv--blue">
+              <span class="mvv__icon"><i class="fa-solid fa-bullseye"></i></span>
+              <h3>Missão</h3>
+              <p>Abastecer o comércio com produtos eletrônicos de qualidade, com agilidade, confiança e condições competitivas.</p>
+            </article>
+            <article class="mvv mvv--orange">
+              <span class="mvv__icon"><i class="fa-solid fa-eye"></i></span>
+              <h3>Visão</h3>
+              <p>Ser referência regional em distribuição de eletrônicos, reconhecida pela seriedade e pelo relacionamento com parceiros.</p>
+            </article>
+            <article class="mvv mvv--green">
+              <span class="mvv__icon"><i class="fa-solid fa-heart"></i></span>
+              <h3>Valores</h3>
+              <p>Ética, transparência, compromisso com prazos, respeito às leis e valorização das pessoas.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section class="section section--alt" id="produtos">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__tag"><i class="fa-solid fa-boxes-stacked"></i> Segmentos</span>
+          <h2>Linhas de produtos eletrônicos</h2>
+          <p>Aparelhos eletrônicos de uso pessoal e doméstico para abastecer a sua loja.</p>
+        </header>
+
+        <div class="products">
+          <article class="card card--icon c-blue">
+            <span class="card__icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+            <h3>Telefonia e acessórios</h3>
+            <p>Celulares, carregadores, cabos, capas, películas e demais acessórios.</p>
+          </article>
+          <article class="card card--icon c-orange">
+            <span class="card__icon"><i class="fa-solid fa-headphones"></i></span>
+            <h3>Áudio</h3>
+            <p>Fones de ouvido, caixas de som, microfones e equipamentos de som.</p>
+          </article>
+          <article class="card card--icon c-pink">
+            <span class="card__icon"><i class="fa-solid fa-tv"></i></span>
+            <h3>Imagem e vídeo</h3>
+            <p>Televisores, suportes, conversores e acessórios de vídeo.</p>
+          </article>
+          <article class="card card--icon c-green">
+            <span class="card__icon"><i class="fa-solid fa-laptop"></i></span>
+            <h3>Informática</h3>
+            <p>Periféricos, mouses, teclados, armazenamento e acessórios para computador.</p>
+          </article>
+          <article class="card card--icon c-purple">
+            <span class="card__icon"><i class="fa-solid fa-gamepad"></i></span>
+            <h3>Games</h3>
+            <p>Controles, consoles e acessórios para o público gamer.</p>
+          </article>
+          <article class="card card--icon c-teal">
+            <span class="card__icon"><i class="fa-solid fa-camera"></i></span>
+            <h3>Foto e câmeras</h3>
+            <p>Câmeras, tripés, cartões de memória e itens para registro de imagem.</p>
+          </article>
+          <article class="card card--icon c-red">
+            <span class="card__icon"><i class="fa-solid fa-plug"></i></span>
+            <h3>Energia e conectividade</h3>
+            <p>Pilhas, baterias, extensões, adaptadores e filtros de linha.</p>
+          </article>
+          <article class="card card--icon c-yellow">
+            <span class="card__icon"><i class="fa-solid fa-house-signal"></i></span>
+            <h3>Casa conectada</h3>
+            <p>Itens eletrônicos de uso doméstico e soluções para o dia a dia.</p>
+          </article>
+        </div>
+
+        <p class="note"><i class="fa-solid fa-circle-info"></i> Os segmentos acima são ilustrativos. Consulte nossa equipe comercial para conhecer o catálogo e a disponibilidade atual.</p>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="section" id="diferenciais">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__tag"><i class="fa-solid fa-star"></i> Por que a Hayamax</span>
+          <h2>Nossos diferenciais</h2>
+          <p>Motivos para escolher uma distribuidora com tradição e estrutura.</p>
+        </header>
+
+        <div class="features">
+          <article class="feature">
+            <span class="feature__icon c-blue"><i class="fa-solid fa-award"></i></span>
+            <div>
+              <h3>Tradição desde 1997</h3>
+              <p>Quase três décadas de experiência no mercado atacadista de eletrônicos.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon c-orange"><i class="fa-solid fa-truck-fast"></i></span>
+            <div>
+              <h3>Logística ágil</h3>
+              <p>Operação organizada para atender pedidos com rapidez e precisão.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon c-green"><i class="fa-solid fa-scale-balanced"></i></span>
+            <div>
+              <h3>Regularidade fiscal</h3>
+              <p>Inscrições estaduais ativas no Paraná, Minas Gerais e Rio Grande do Sul.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon c-pink"><i class="fa-solid fa-tags"></i></span>
+            <div>
+              <h3>Condições comerciais</h3>
+              <p>Negociações pensadas para lojistas, revendedores e empresas parceiras.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon c-purple"><i class="fa-solid fa-user-shield"></i></span>
+            <div>
+              <h3>Proteção de dados</h3>
+              <p>Tratamento de informações conforme a Lei Geral de Proteção de Dados (LGPD).</p>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon c-teal"><i class="fa-solid fa-headset"></i></span>
+            <div>
+              <h3>Atendimento próximo</h3>
+              <p>Equipe disponível por telefone e e-mail para esclarecer suas dúvidas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section section--dark" id="processo">
+      <div class="container">
+        <header class="section__head section__head--light">
+          <span class="section__tag section__tag--light"><i class="fa-solid fa-route"></i> Passo a passo</span>
+          <h2>Como se tornar um parceiro</h2>
+          <p>Um processo simples, do primeiro contato à entrega.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <span class="step__icon"><i class="fa-solid fa-phone-volume"></i></span>
+            <h3>Contato</h3>
+            <p>Fale com a nossa equipe por telefone ou e-mail.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <span class="step__icon"><i class="fa-solid fa-address-card"></i></span>
+            <h3>Cadastro</h3>
+            <p>Envie os dados da sua empresa para análise cadastral.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <span class="step__icon"><i class="fa-solid fa-file-signature"></i></span>
+            <h3>Cotação</h3>
+            <p>Receba condições e valores conforme o seu perfil de compra.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">4</span>
+            <span class="step__icon"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+            <h3>Faturamento</h3>
+            <p>Pedido aprovado e emissão da documentação fiscal.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">5</span>
+            <span class="step__icon"><i class="fa-solid fa-box-open"></i></span>
+            <h3>Entrega</h3>
+            <p>Mercadoria despachada e acompanhada até o destino.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ATUAÇÃO -->
+    <section class="section" id="atuacao">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__tag"><i class="fa-solid fa-earth-americas"></i> Presença</span>
+          <h2>Áreas de atuação</h2>
+          <p>Selecione um estado para ver as inscrições estaduais cadastradas.</p>
+        </header>
+
+        <div class="tabs" id="stateTabs">
+          <div class="tabs__nav" role="tablist" aria-label="Estados de atuação">
+            <button class="tab active" role="tab" aria-selected="true" data-tab="pr"><i class="fa-solid fa-location-dot"></i> Paraná</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="mg"><i class="fa-solid fa-location-dot"></i> Minas Gerais</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="rs"><i class="fa-solid fa-location-dot"></i> Rio Grande do Sul</button>
+          </div>
+
+          <div class="tabs__panel active" id="tab-pr" role="tabpanel">
+            <div class="state">
+              <span class="state__icon c-blue"><i class="fa-solid fa-building-flag"></i></span>
+              <div>
+                <h3>Paraná <small>Sede da empresa</small></h3>
+                <p>Matriz localizada em Ibiporã. O estado concentra a operação principal e possui duas inscrições estaduais.</p>
+                <ul class="ie-list">
+                  <li><span>Inscrição Estadual PR</span><strong>90127370-73</strong></li>
+                  <li><span>Inscrição Estadual PR</span><strong>90594690-00</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tabs__panel" id="tab-mg" role="tabpanel" hidden>
+            <div class="state">
+              <span class="state__icon c-orange"><i class="fa-solid fa-mountain-sun"></i></span>
+              <div>
+                <h3>Minas Gerais <small>Presença fiscal</small></h3>
+                <p>Inscrição estadual ativa para operações comerciais no estado de Minas Gerais.</p>
+                <ul class="ie-list">
+                  <li><span>Inscrição Estadual MG</span><strong>147271949.00-40</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tabs__panel" id="tab-rs" role="tabpanel" hidden>
+            <div class="state">
+              <span class="state__icon c-green"><i class="fa-solid fa-wheat-awn"></i></span>
+              <div>
+                <h3>Rio Grande do Sul <small>Presença fiscal</small></h3>
+                <p>Duas inscrições estaduais para atender o mercado gaúcho.</p>
+                <ul class="ie-list">
+                  <li><span>Inscrição Estadual RS</span><strong>096/3498649</strong></li>
+                  <li><span>Inscrição Estadual RS</span><strong>900/0014005</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DADOS DA EMPRESA -->
+    <section class="section section--alt" id="empresa">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__tag"><i class="fa-solid fa-id-card"></i> Transparência</span>
+          <h2>Dados cadastrais</h2>
+          <p>Informações oficiais da empresa. Clique no ícone para copiar.</p>
+        </header>
+
+        <div class="data-grid">
+          <div class="data-card data-card--wide">
+            <span class="data-card__icon c-blue"><i class="fa-solid fa-building"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">Razão Social</span>
+              <strong>Hayamax Distribuidora de Produtos Eletronicos LTDA</strong>
+            </div>
+            <button class="copy" data-copy="Hayamax Distribuidora de Produtos Eletronicos LTDA" aria-label="Copiar razão social"><i class="fa-regular fa-copy"></i></button>
+          </div>
+
+          <div class="data-card">
+            <span class="data-card__icon c-orange"><i class="fa-solid fa-hashtag"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">CNPJ</span>
+              <strong>01.725.627/0001-72</strong>
+            </div>
+            <button class="copy" data-copy="01.725.627/0001-72" aria-label="Copiar CNPJ"><i class="fa-regular fa-copy"></i></button>
+          </div>
+
+          <div class="data-card">
+            <span class="data-card__icon c-green"><i class="fa-solid fa-calendar-days"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">Data de abertura</span>
+              <strong>28/02/1997 <small id="companyAge">29 anos e 9 meses</small></strong>
+            </div>
+          </div>
+
+          <div class="data-card">
+            <span class="data-card__icon c-purple"><i class="fa-solid fa-scale-balanced"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">Natureza jurídica</span>
+              <strong>Sociedade Empresária Limitada</strong>
+            </div>
+          </div>
+
+          <div class="data-card">
+            <span class="data-card__icon c-pink"><i class="fa-solid fa-chart-pie"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">Porte</span>
+              <strong>Sem enquadramento</strong>
+            </div>
+          </div>
+
+          <div class="data-card data-card--wide">
+            <span class="data-card__icon c-teal"><i class="fa-solid fa-briefcase"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">Atividade principal (CNAE)</span>
+              <strong>46.49-4-02 - Comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico</strong>
+            </div>
+            <button class="copy" data-copy="46.49-4-02 - Comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico" aria-label="Copiar CNAE"><i class="fa-regular fa-copy"></i></button>
+          </div>
+
+          <div class="data-card data-card--wide">
+            <span class="data-card__icon c-red"><i class="fa-solid fa-location-dot"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">Endereço</span>
+              <strong>Rua João Marques de Nóbrega, 300 - Andar 1, Sala 02 - Setor 3 - CEP 86206-240 - Ibiporã/PR</strong>
+            </div>
+            <button class="copy" data-copy="Rua Joao Marques de Nobrega, 300, Andar 1 Sala 02, Setor 3, CEP 86206-240, Ibiporã - PR" aria-label="Copiar endereço"><i class="fa-regular fa-copy"></i></button>
+          </div>
+
+          <div class="data-card">
+            <span class="data-card__icon c-blue"><i class="fa-solid fa-envelope"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">E-mail</span>
+              <strong>auditoria@hayamax.com.br</strong>
+            </div>
+            <button class="copy" data-copy="auditoria@hayamax.com.br" aria-label="Copiar e-mail"><i class="fa-regular fa-copy"></i></button>
+          </div>
+
+          <div class="data-card">
+            <span class="data-card__icon c-orange"><i class="fa-solid fa-phone"></i></span>
+            <div class="data-card__body">
+              <span class="data-card__label">Telefone</span>
+              <strong>(43) 3377-6600</strong>
+            </div>
+            <button class="copy" data-copy="(43) 3377-6600" aria-label="Copiar telefone"><i class="fa-regular fa-copy"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head">
+          <span class="section__tag"><i class="fa-solid fa-circle-question"></i> Dúvidas</span>
+          <h2>Perguntas frequentes</h2>
+          <p>Respostas rápidas sobre a Hayamax.</p>
+        </header>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span><i class="fa-solid fa-store"></i> A Hayamax vende para consumidor final?</span><i class="fa-solid fa-chevron-down accordion__arrow"></i></button>
+            <div class="accordion__body"><p>Não. A atividade da empresa é o comércio atacadista, voltado a lojistas, revendedores e empresas. Para consultar condições de compra, entre em contato com nossa equipe.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span><i class="fa-solid fa-map"></i> Em quais estados a empresa possui inscrição estadual?</span><i class="fa-solid fa-chevron-down accordion__arrow"></i></button>
+            <div class="accordion__body"><p>A Hayamax possui inscrições estaduais no Paraná (duas), Minas Gerais (uma) e Rio Grande do Sul (duas). Os números estão na seção <a href="#atuacao">Áreas de atuação</a>.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span><i class="fa-solid fa-file-circle-check"></i> Como solicito um cadastro de cliente?</span><i class="fa-solid fa-chevron-down accordion__arrow"></i></button>
+            <div class="accordion__body"><p>Utilize o formulário da seção <a href="#contato">Contato</a>, envie um e-mail para auditoria@hayamax.com.br ou ligue para (43) 3377-6600.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span><i class="fa-solid fa-calendar"></i> Há quanto tempo a empresa atua no mercado?</span><i class="fa-solid fa-chevron-down accordion__arrow"></i></button>
+            <div class="accordion__body"><p>A empresa foi aberta em 28 de fevereiro de 1997, acumulando quase três décadas de atuação.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span><i class="fa-solid fa-lock"></i> Como meus dados pessoais são tratados?</span><i class="fa-solid fa-chevron-down accordion__arrow"></i></button>
+            <div class="accordion__body"><p>Os dados são tratados conforme a LGPD, apenas para as finalidades informadas. Veja os detalhes na nossa <a href="#privacidade">Política de Privacidade</a>.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section section--alt" id="contato">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__tag"><i class="fa-solid fa-paper-plane"></i> Contato</span>
+          <h2>Fale com a Hayamax</h2>
+          <p>Estamos prontos para atender você.</p>
+        </header>
+
+        <div class="contact">
+          <div class="contact__info">
+            <a href="tel:+554333776600" class="contact__item">
+              <span class="contact__icon c-orange"><i class="fa-solid fa-phone-volume"></i></span>
+              <div><span>Telefone</span><strong>(43) 3377-6600</strong></div>
+            </a>
+            <a href="mailto:auditoria@hayamax.com.br" class="contact__item">
+              <span class="contact__icon c-blue"><i class="fa-solid fa-envelope-open-text"></i></span>
+              <div><span>E-mail</span><strong>auditoria@hayamax.com.br</strong></div>
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Joao+Marques+de+Nobrega+300+Ibipora+PR" target="_blank" rel="noopener" class="contact__item">
+              <span class="contact__icon c-red"><i class="fa-solid fa-map-location-dot"></i></span>
+              <div><span>Endereço</span><strong>Rua João Marques de Nóbrega, 300<br>Andar 1, Sala 02 - Setor 3<br>CEP 86206-240 - Ibiporã/PR</strong></div>
+            </a>
+            <div class="contact__item">
+              <span class="contact__icon c-green"><i class="fa-solid fa-id-badge"></i></span>
+              <div><span>CNPJ</span><strong>01.725.627/0001-72</strong></div>
+            </div>
+          </div>
+
+          <form class="form" id="contactForm" novalidate>
+            <h3><i class="fa-solid fa-message"></i> Envie sua mensagem</h3>
+            <div class="form__row">
+              <label class="field">
+                <span>Nome completo *</span>
+                <input type="text" id="name" name="name" placeholder="Seu nome" required>
+              </label>
+              <label class="field">
+                <span>Empresa</span>
+                <input type="text" id="company" name="company" placeholder="Nome da sua empresa">
+              </label>
+            </div>
+            <div class="form__row">
+              <label class="field">
+                <span>E-mail *</span>
+                <input type="email" id="email" name="email" placeholder="voce@empresa.com.br" required>
+              </label>
+              <label class="field">
+                <span>Telefone</span>
+                <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" maxlength="15">
+              </label>
+            </div>
+            <label class="field">
+              <span>Assunto</span>
+              <select id="subject" name="subject">
+                <option>Quero ser cliente / parceiro</option>
+                <option>Solicitar cotação</option>
+                <option>Informações cadastrais</option>
+                <option>Assuntos de privacidade (LGPD)</option>
+                <option>Outros assuntos</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Mensagem *</span>
+              <textarea id="message" name="message" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+            </label>
+            <label class="check">
+              <input type="checkbox" id="consent" required>
+              <span>Li e concordo com a <a href="#privacidade">Política de Privacidade</a>.</span>
+            </label>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn--accent btn--lg btn--block"><i class="fa-solid fa-paper-plane"></i> Enviar mensagem</button>
+            <small class="form__hint">Ao enviar, seu aplicativo de e-mail será aberto com a mensagem preenchida.</small>
+          </form>
+        </div>
+
+        <div class="map">
+          <iframe title="Localização da Hayamax em Ibiporã - PR" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Rua+Joao+Marques+de+Nobrega+300+Ibipora+PR&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- POLÍTICA DE PRIVACIDADE -->
+    <section class="section privacy" id="privacidade">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__tag"><i class="fa-solid fa-user-shield"></i> LGPD</span>
+          <h2>Política de Privacidade</h2>
+          <p>Última atualização: <time datetime="2026-11-28">28 de novembro de 2026</time></p>
+        </header>
+
+        <div class="privacy__layout">
+          <aside class="privacy__toc" aria-label="Índice da política">
+            <h3><i class="fa-solid fa-list-ul"></i> Índice</h3>
+            <ol id="privacyToc">
+              <li><a href="#p1">Introdução</a></li>
+              <li><a href="#p2">Quem é o controlador</a></li>
+              <li><a href="#p3">Dados que coletamos</a></li>
+              <li><a href="#p4">Finalidades e bases legais</a></li>
+              <li><a href="#p5">Compartilhamento de dados</a></li>
+              <li><a href="#p6">Cookies e tecnologias</a></li>
+              <li><a href="#p7">Armazenamento e segurança</a></li>
+              <li><a href="#p8">Prazo de retenção</a></li>
+              <li><a href="#p9">Direitos do titular</a></li>
+              <li><a href="#p10">Crianças e adolescentes</a></li>
+              <li><a href="#p11">Links de terceiros</a></li>
+              <li><a href="#p12">Alterações desta política</a></li>
+              <li><a href="#p13">Contato e encarregado</a></li>
+            </ol>
+          </aside>
+
+          <div class="privacy__content">
+            <article class="policy" id="p1">
+              <h3><span class="policy__num">1</span> Introdução</h3>
+              <p>A <strong>Hayamax Distribuidora de Produtos Eletrônicos LTDA</strong> respeita a sua privacidade e se compromete a proteger os dados pessoais que trata. Esta Política explica, de forma clara, quais informações coletamos, para que as utilizamos, com quem as compartilhamos e quais são os seus direitos, em conformidade com a <strong>Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD)</strong>.</p>
+              <p>Ao utilizar este site ou entrar em contato conosco, você declara ter lido e compreendido esta Política.</p>
+            </article>
+
+            <article class="policy" id="p2">
+              <h3><span class="policy__num">2</span> Quem é o controlador</h3>
+              <p>O controlador responsável pelo tratamento dos dados pessoais é:</p>
+              <ul class="policy__list">
+                <li><strong>Razão social:</strong> Hayamax Distribuidora de Produtos Eletronicos LTDA</li>
+                <li><strong>CNPJ:</strong> 01.725.627/0001-72</li>
+                <li><strong>Endereço:</strong> Rua João Marques de Nóbrega, 300, Andar 1, Sala 02, Setor 3, CEP 86206-240, Ibiporã/PR</li>
+                <li><strong>E-mail:</strong> auditoria@hayamax.com.br</li>
+                <li><strong>Telefone:</strong> (43) 3377-6600</li>
+              </ul>
+            </article>
+
+            <article class="policy" id="p3">
+              <h3><span class="policy__num">3</span> Dados que coletamos</h3>
+              <p>Podemos coletar as seguintes categorias de informações:</p>
+              <div class="policy__grid">
+                <div class="policy__box">
+                  <h4><i class="fa-solid fa-keyboard"></i> Fornecidos por você</h4>
+                  <ul>
+                    <li>Nome, empresa e cargo</li>
+                    <li>E-mail e telefone</li>
+                    <li>Conteúdo das mensagens enviadas</li>
+                    <li>Dados cadastrais de pessoa jurídica (CNPJ, inscrições estaduais, endereço)</li>
+                  </ul>
+                </div>
+                <div class="policy__box">
+                  <h4><i class="fa-solid fa-computer"></i> Coletados automaticamente</h4>
+                  <ul>
+                    <li>Endereço IP e data/hora de acesso</li>
+                    <li>Tipo de navegador e dispositivo</li>
+                    <li>Páginas visitadas e tempo de navegação</li>
+                    <li>Preferências de cookies</li>
+                  </ul>
+                </div>
+              </div>
+              <p>Não solicitamos dados pessoais sensíveis por meio deste site. Pedimos que não os envie em seus contatos.</p>
+            </article>
+
+            <article class="policy" id="p4">
+              <h3><span class="policy__num">4</span> Finalidades e bases legais</h3>
+              <p>Tratamos os dados somente para finalidades legítimas, específicas e informadas:</p>
+              <div class="table-wrap">
+                <table class="policy__table">
+                  <thead>
+                    <tr><th>Finalidade</th><th>Base legal (LGPD)</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Responder contatos, dúvidas e solicitações de cotação</td><td>Execução de procedimentos preliminares relacionados a contrato; legítimo interesse</td></tr>
+                    <tr><td>Análise cadastral e relacionamento comercial com clientes e parceiros</td><td>Execução de contrato; legítimo interesse</td></tr>
+                    <tr><td>Cumprimento de obrigações fiscais, contábeis e regulatórias</td><td>Cumprimento de obrigação legal ou regulatória</td></tr>
+                    <tr><td>Segurança do site e prevenção a fraudes</td><td>Legítimo interesse</td></tr>
+                    <tr><td>Estatísticas de uso e melhoria da navegação</td><td>Consentimento / legítimo interesse</td></tr>
+                    <tr><td>Exercício regular de direitos em processos administrativos ou judiciais</td><td>Exercício regular de direitos</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="policy" id="p5">
+              <h3><span class="policy__num">5</span> Compartilhamento de dados</h3>
+              <p>Não vendemos dados pessoais. Podemos compartilhá-los apenas quando necessário, com:</p>
+              <ul class="policy__list">
+                <li><strong>Prestadores de serviços</strong> que apoiam nossa operação (hospedagem, tecnologia, contabilidade, logística), sob obrigações de confidencialidade;</li>
+                <li><strong>Autoridades públicas</strong>, quando houver exigência legal, ordem judicial ou requisição regulatória;</li>
+                <li><strong>Assessores jurídicos e auditores</strong>, para defesa de direitos e verificação de conformidade.</li>
+              </ul>
+            </article>
+
+            <article class="policy" id="p6">
+              <h3><span class="policy__num">6</span> Cookies e tecnologias</h3>
+              <p>Cookies são pequenos arquivos armazenados no seu navegador. Utilizamos:</p>
+              <div class="policy__grid">
+                <div class="policy__box">
+                  <h4><i class="fa-solid fa-gear"></i> Essenciais</h4>
+                  <p>Necessários ao funcionamento do site e à guarda das suas preferências, como a escolha sobre cookies.</p>
+                </div>
+                <div class="policy__box">
+                  <h4><i class="fa-solid fa-chart-line"></i> Estatísticos</h4>
+                  <p>Ajudam a entender como o site é usado, de forma agregada, para melhorar o conteúdo e a navegação.</p>
+                </div>
+              </div>
+              <p>Você pode gerenciar ou apagar cookies nas configurações do seu navegador. A desativação de cookies essenciais pode afetar o funcionamento de algumas áreas do site.</p>
+            </article>
+
+            <article class="policy" id="p7">
+              <h3><span class="policy__num">7</span> Armazenamento e segurança</h3>
+              <p>Adotamos medidas técnicas e administrativas razoáveis para proteger os dados contra acessos não autorizados, perda, alteração ou divulgação indevida, tais como controle de acesso, uso de conexão segura (HTTPS) e boas práticas de segurança da informação.</p>
+              <p>Nenhum sistema é totalmente imune a riscos. Em caso de incidente de segurança que possa acarretar risco ou dano relevante, comunicaremos os titulares e a Autoridade Nacional de Proteção de Dados (ANPD), conforme a legislação.</p>
+            </article>
+
+            <article class="policy" id="p8">
+              <h3><span class="policy__num">8</span> Prazo de retenção</h3>
+              <p>Mantemos os dados pelo tempo necessário para cumprir as finalidades descritas, respeitando os prazos legais aplicáveis, incluindo os de natureza fiscal, tributária e contábil. Encerrado o prazo, os dados são eliminados ou anonimizados, salvo quando a lei permitir ou exigir a sua conservação.</p>
+            </article>
+
+            <article class="policy" id="p9">
+              <h3><span class="policy__num">9</span> Direitos do titular</h3>
+              <p>Nos termos do art. 18 da LGPD, você pode solicitar a qualquer momento:</p>
+              <ul class="policy__checks">
+                <li><i class="fa-solid fa-check"></i> Confirmação da existência de tratamento</li>
+                <li><i class="fa-solid fa-check"></i> Acesso aos seus dados</li>
+                <li><i class="fa-solid fa-check"></i> Correção de dados incompletos, inexatos ou desatualizados</li>
+                <li><i class="fa-solid fa-check"></i> Anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos</li>
+                <li><i class="fa-solid fa-check"></i> Portabilidade, mediante requisição expressa</li>
+                <li><i class="fa-solid fa-check"></i> Eliminação dos dados tratados com base no consentimento</li>
+                <li><i class="fa-solid fa-check"></i> Informação sobre compartilhamentos realizados</li>
+                <li><i class="fa-solid fa-check"></i> Informação sobre a possibilidade de não fornecer consentimento e suas consequências</li>
+                <li><i class="fa-solid fa-check"></i> Revogação do consentimento</li>
+                <li><i class="fa-solid fa-check"></i> Reclamação perante a ANPD</li>
+              </ul>
+              <p>Para exercer seus direitos, envie uma solicitação para <a href="mailto:auditoria@hayamax.com.br?subject=Solicita%C3%A7%C3%A3o%20LGPD">auditoria@hayamax.com.br</a>. Poderemos solicitar informações para confirmar a sua identidade antes de atender o pedido.</p>
+            </article>
+
+            <article class="policy" id="p10">
+              <h3><span class="policy__num">10</span> Crianças e adolescentes</h3>
+              <p>Este site é direcionado a empresas e profissionais. Não coletamos intencionalmente dados de crianças e adolescentes. Se tomarmos conhecimento de coleta indevida, os dados serão excluídos.</p>
+            </article>
+
+            <article class="policy" id="p11">
+              <h3><span class="policy__num">11</span> Links de terceiros</h3>
+              <p>O site pode conter links para páginas de terceiros, como mapas e redes sociais. Não nos responsabilizamos pelas práticas de privacidade desses sites. Recomendamos a leitura das respectivas políticas antes de fornecer qualquer informação.</p>
+            </article>
+
+            <article class="policy" id="p12">
+              <h3><span class="policy__num">12</span> Alterações desta política</h3>
+              <p>Esta Política pode ser atualizada periodicamente para refletir mudanças legais ou em nossas práticas. A data da última revisão é sempre indicada no topo desta seção. Recomendamos consultá-la regularmente.</p>
+            </article>
+
+            <article class="policy policy--contact" id="p13">
+              <h3><span class="policy__num">13</span> Contato e encarregado (DPO)</h3>
+              <p>Dúvidas, solicitações ou reclamações sobre privacidade e proteção de dados podem ser encaminhadas ao nosso canal oficial:</p>
+              <div class="policy__contact">
+                <a href="mailto:auditoria@hayamax.com.br"><i class="fa-solid fa-envelope"></i> auditoria@hayamax.com.br</a>
+                <a href="tel:+554333776600"><i class="fa-solid fa-phone"></i> (43) 3377-6600</a>
+                <span><i class="fa-solid fa-location-dot"></i> Rua João Marques de Nóbrega, 300 - Ibiporã/PR</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col footer__col--brand">
+        <a href="#inicio" class="logo logo--light">
+          <span class="logo__icon"><i class="fa-solid fa-bolt"></i></span>
+          <span class="logo__text">HAYA<strong>MAX</strong></span>
+        </a>
+        <p>Distribuidora de produtos eletrônicos com atuação atacadista desde 1997.</p>
+        <div class="social">
+          <a href="mailto:auditoria@hayamax.com.br" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+554333776600" aria-label="Telefone"><i class="fa-solid fa-phone"></i></a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Joao+Marques+de+Nobrega+300+Ibipora+PR" target="_blank" rel="noopener" aria-label="Mapa"><i class="fa-solid fa-location-dot"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#atuacao">Atuação</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="#empresa">Dados cadastrais</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="#privacidade">Política de Privacidade</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <ul class="footer__contact">
+          <li><i class="fa-solid fa-phone"></i> (43) 3377-6600</li>
+          <li><i class="fa-solid fa-envelope"></i> auditoria@hayamax.com.br</li>
+          <li><i class="fa-solid fa-location-dot"></i> Rua João Marques de Nóbrega, 300<br>Andar 1, Sala 02 - Setor 3<br>86206-240 - Ibiporã/PR</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year">2026</span> Hayamax Distribuidora de Produtos Eletronicos LTDA. Todos os direitos reservados.</p>
+        <p>CNPJ 01.725.627/0001-72</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO VOLTAR AO TOPO -->
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- AVISO DE COOKIES -->
+  <div class="cookie" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
+    <div class="cookie__icon"><i class="fa-solid fa-cookie-bite"></i></div>
+    <p>Utilizamos cookies para melhorar sua experiência. Saiba mais na nossa <a href="#privacidade">Política de Privacidade</a>.</p>
+    <div class="cookie__actions">
+      <button class="btn btn--accent btn--sm" id="cookieAccept">Aceitar</button>
+      <button class="btn btn--outline btn--sm" id="cookieDecline">Recusar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
